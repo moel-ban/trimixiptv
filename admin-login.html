@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Connexion administrateur — Trimix IPTV</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <style>
+    body{min-height:100vh;background:#17152e;display:grid;place-items:center;padding:20px}.login-shell{width:min(430px,100%)}.login-brand{justify-content:center;margin:0 0 35px}.login-card{background:#fff;border-radius:14px;padding:38px;box-shadow:0 25px 60px #0005}.login-card h1{font:600 28px "Space Grotesk";margin:0 0 8px;text-align:center;letter-spacing:-1px}.login-card>p{color:#8d8da0;text-align:center;font-size:13px;margin:0 0 30px}.login-form{display:grid;gap:17px}.login-form label{font-size:11px;font-weight:700;color:#24243a}.login-form input{display:block;width:100%;margin-top:6px;border:1px solid #ececf3;border-radius:6px;padding:13px;font:13px "DM Sans";outline:0}.login-form input:focus{border-color:#4a28e8;box-shadow:0 0 0 3px #4a28e815}.login-submit{border:0;background:#4a28e8;color:#fff;padding:14px;border-radius:6px;font:600 13px "DM Sans";cursor:pointer;margin-top:5px}.login-error{display:none;background:#fff0f1;color:#d64e5a;border-radius:5px;padding:10px;font-size:11px}.login-error.show{display:block}.login-note{color:#aaa8b8;text-align:center;font-size:10px;margin:23px 0 0}.login-back{display:block;text-align:center;color:#c8f064;font-size:12px;margin-top:22px}
+  </style>
+</head>
+<body>
+  <div class="login-shell">
+    <a class="dash-brand login-brand" href="index.html"><span class="dash-logo">▶</span><span>Trimix <b>IPTV</b></span></a>
+    <section class="login-card">
+      <h1>Bienvenue</h1>
+      <p>Connectez-vous à votre espace administrateur.</p>
+      <form class="login-form" id="loginForm">
+        <label>Adresse e-mail<input id="email" type="email" autocomplete="username" required placeholder="votre@email.com"></label>
+        <label>Mot de passe<input id="password" type="password" autocomplete="current-password" required placeholder="••••••••"></label>
+        <div class="login-error" id="loginError">Adresse e-mail ou mot de passe incorrect.</div>
+        <button class="login-submit" type="submit">Se connecter →</button>
+      </form>
+      <p class="login-note">Espace privé · Accès réservé à l'administration</p>
+    </section>
+    <a class="login-back" href="index.html">← Retourner au site</a>
+  </div>
+  <script>
+    document.querySelector("#loginForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const valid = document.querySelector("#email").value.trim().toLowerCase() === "tahaiptv@gmail.com" && document.querySelector("#password").value === "Taha@2005";
+      if (valid) { sessionStorage.setItem("trimixAdminAuthenticated", "true"); window.location.href = "dashboard.html"; }
+      else document.querySelector("#loginError").classList.add("show");
+    });
+  </script>
+</body>
+</html>
