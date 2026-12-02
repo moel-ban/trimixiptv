@@ -37,7 +37,7 @@ if (article) {
   if (toc && headings.length) {
     toc.innerHTML = `<strong>Dans ce guide</strong><ol>${headings.map((heading) => `<li><a href="#${heading.id}">${heading.textContent}</a></li>`).join("")}</ol>`;
   }
-  const articleOrder = ["guide-achat-iptv.html", "guide-installation.html", "guide-multi-ecrans.html", "guide-lecteur.html"];
+  const articleOrder = ["meilleur-iptv-2027.html", "iptv-multi-ecrans-1-2-3.html", "guide-achat-iptv.html", "guide-installation.html", "guide-multi-ecrans.html", "guide-lecteur.html"];
   const current = location.pathname.split("/").pop();
   const position = articleOrder.indexOf(current);
   const previous = position > 0 ? articleOrder[position - 1] : null;
