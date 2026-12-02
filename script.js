@@ -21,8 +21,8 @@ if (footer && !footer.querySelector(".app-downloads")) {
   const appDownloads = document.createElement("div");
   appDownloads.className = "app-downloads";
   appDownloads.innerHTML = `
-    <h4>Compatibilit?</h4>
-    <a href="https://apps.apple.com/fr/app/smarters-pro/id6450746159" target="_blank" rel="noopener" aria-label="T?l?charger Smarters Pro sur l'App Store">
+    <h4>Compatibilitè</h4>
+    <a href="https://apps.apple.com/fr/app/smarters-pro/id6450746159" target="_blank" rel="noopener" aria-label="Télécharger Smarters Pro sur l'App Store">
       <img src="https://trimixiptv.com/wp-content/uploads/2025/04/download-apple-store.svg" alt="Smarters Pro App Store">
     </a>
     <a href="https://apps.apple.com/fr/app/smarters-pro/id6450746159" target="_blank" rel="noopener" aria-label="Smarters Pro">
