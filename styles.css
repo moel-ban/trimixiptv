@@ -11,3 +11,4 @@
 
 /* Desktop browser-width correction for the original homepage proportions */
 @media (min-width:801px) and (max-width:1400px){.site-header{padding-left:24px;padding-right:24px}.site-header .header-logo{width:205px}.site-header .desktop-nav{gap:17px;font-size:11px;white-space:nowrap}.site-header .header-actions{gap:14px;flex-shrink:0}.site-header .header-test{padding:14px 18px;font-size:11px;white-space:nowrap}.site-header .cart-link{font-size:18px}.original-hero{margin-top:48px;padding:82px 36px 72px;min-height:610px;gap:34px}.original-hero h1{font-size:52px;line-height:1.12;letter-spacing:-2px}.original-hero .eyebrow{margin-bottom:25px}.original-hero .hero-text{font-size:15px;line-height:1.65}.original-hero .hero-text-small{font-size:14px}.original-art{height:430px}}
+.header-logo{width:215px;height:auto;object-fit:contain}.footer-brand .header-logo{filter:none;background:#fff;padding:8px;border-radius:5px}.header-logo[src="logo.png"]{object-fit:contain}
