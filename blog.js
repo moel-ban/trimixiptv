@@ -17,9 +17,18 @@ categoryButtons.forEach((button) => button.addEventListener("click", () => {
   button.classList.add("active");
   filterArticles();
 }));
+blogCards.forEach((card) => {
+  if (!card.querySelector(".card-author")) {
+    card.insertAdjacentHTML("beforeend", `<div class="card-author"><span class="mini-avatar">T</span><span>Équipe éditoriale Trimix</span></div>`);
+  }
+});
 
 const article = document.querySelector(".article[data-article]");
 if (article) {
+  const meta = document.querySelector(".article-meta");
+  if (meta && !meta.textContent.includes("Publié par")) {
+    meta.textContent = `Publié par Équipe éditoriale Trimix · ${meta.textContent}`;
+  }
   const toc = document.querySelector("#articleToc");
   const headings = [...article.querySelectorAll("h2, h3")];
   headings.forEach((heading, index) => {
