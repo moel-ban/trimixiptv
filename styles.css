@@ -8,3 +8,6 @@
 
 /* Homepage sizing corrections */
 .home-pricing .product-image{display:none}.home-pricing .price-card h3{margin-top:26px}.original-hero h1{font-family:"DM Sans",Arial,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-2.8px}.original-hero .eyebrow{margin-bottom:35px}.original-hero .hero-text{font-size:17px}.original-art{padding:0;box-shadow:none}.original-art img{object-fit:contain}.cart-link{font-size:20px;line-height:1}
+
+/* Desktop browser-width correction for the original homepage proportions */
+@media (min-width:801px) and (max-width:1400px){.site-header{padding-left:24px;padding-right:24px}.site-header .header-logo{width:205px}.site-header .desktop-nav{gap:17px;font-size:11px;white-space:nowrap}.site-header .header-actions{gap:14px;flex-shrink:0}.site-header .header-test{padding:14px 18px;font-size:11px;white-space:nowrap}.site-header .cart-link{font-size:18px}.original-hero{margin-top:48px;padding:82px 36px 72px;min-height:610px;gap:34px}.original-hero h1{font-size:52px;line-height:1.12;letter-spacing:-2px}.original-hero .eyebrow{margin-bottom:25px}.original-hero .hero-text{font-size:15px;line-height:1.65}.original-hero .hero-text-small{font-size:14px}.original-art{height:430px}}
