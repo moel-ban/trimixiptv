@@ -11,5 +11,8 @@ document.querySelector(".summary-lines > div:first-child b").textContent = selec
 document.querySelector(".summary-total strong").textContent = selectedPlan.price;
 document.querySelector("#checkoutForm").addEventListener("submit", (event) => {
   event.preventDefault();
+  const form = new FormData(event.currentTarget);
+  const message = `Bonjour Trimix IPTV, je souhaite commander l'abonnement ${selectedPlan.duration} pour 2 écrans. Nom : ${form.get("prenom")} ${form.get("nom")}. E-mail : ${form.get("email")}.`;
+  window.open(`https://wa.me/33708261306?text=${encodeURIComponent(message)}`, "_blank", "noopener");
   document.querySelector("#success").classList.add("show");
 });
